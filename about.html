@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สั่งกาแฟออนไลน์</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">ร้านฮิมบ้านcoffee</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="ิิิindex.html">หน้าแรก</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">สั่งซื้อ</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">แกลเลอรี่</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">ติดต่อ</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h2 class="mb-0">☕ สั่งกาแฟออนไลน์</h2>
+                    </div>
+                    <div class="card-body">
+                        <form action="result.html" method="GET">
+                            <div class="mb-3">
+                                <label for="customer_name" class="form-label">ชื่อลูกค้า:</label>
+                                <input type="text" id="customer_name" name="customer_name" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="coffee_menu" class="form-label">เลือกเมนู:</label>
+                                <select id="coffee_menu" name="coffee_menu" class="form-select">
+                                    <option value="ลาเต้เย็น">ลาเต้เย็น (Iced Latte)</option>
+                                    <option value="อเมริกาโน่">อเมริกาโน่ (Americano)</option>
+                                    <option value="คาปูชิโน่">คาปูชิโน่ (Cappuccino)</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">ความหวาน:</label><br>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="sweet" id="sweet100" value="100%" checked>
+                                    <label class="form-check-label" for="sweet100">หวานปกติ</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="sweet" id="sweet50" value="50%">
+                                    <label class="form-check-label" for="sweet50">หวานน้อย</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="sweet" id="sweet0" value="0%">
+                                    <label class="form-check-label" for="sweet0">ไม่หวาน</label>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">ยืนยันการสั่งซื้อ</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
